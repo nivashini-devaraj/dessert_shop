@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- Font Family: Inria Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg">
+    <div class="container-fluid">
+
+        <!-- Logo -->
+        <a class="navbar-brand" href="index.html">
+        <img src="images/logo.png" alt="Dessert House Logo">
+        </a>
+
+        <!-- Mobile toggle -->
+        <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarContent">
+        <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Navbar content -->
+        <div class="collapse navbar-collapse" id="navbarContent">
+
+        <!-- Center menu -->
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+            <a class="nav-link" href="about.html">About Us</a>
+            </li>
+            <li class="nav-item dropdown">
+        <a 
+            class="nav-link"
+            href="#"
+            role="button"
+            data-bs-toggle="dropdown"
+            aria-expanded="false">
+            Desserts
+        </a>
+            <ul class="dropdown-menu">
+                    <li><a class="dropdown-item desert-item" href="all_deserts.html">All Desserts</a></li>
+                    <li><a class="dropdown-item desert-item" href="pastries.html">Pastry</a></li>
+                    <li><a class="dropdown-item desert-item" href="brownies.html">Brownies</a></li>
+                    <li><a class="dropdown-item desert-item" href="tart.html">Tart</a></li>
+                    <li><a class="dropdown-item desert-item" href="tea_cake.html">Tea Cake</a></li>
+                    <li><a class="dropdown-item desert-item" href="cupcake.html">Cup Cake</a></li>
+                    <li><a class="dropdown-item desert-item" href="jar_cake.html">Jar Cake</a></li>
+                    <li><a class="dropdown-item desert-item" href="combos.html">Combos</a></li>
+                </ul>
+            </li>
+            <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+        </ul>
+
+        <!-- Right side -->
+        <div class="d-flex align-items-center flex-column flex-lg-row gap-3">
+            <div class="dropdown">
+                <form class="search-form"  data-bs-toggle="dropdown"
+                    aria-expanded="false">
+                <input
+                    class="form-control search-input"
+                    type="search" placeholder="Search">
+                <img src="images/Vector.png">
+                </form>
+                <div class="dropdown-menu  p-3" style="min-width: 260px;">
+                    <div class="row g-2">
+
+                    <div class="col-6">
+                        <a class="dropdown-item dropdown-itemform text-center" href="brownies.html">Brownies</a>
+                    </div>
+
+                    <div class="col-6">
+                        <a class="dropdown-item dropdown-itemform text-center" href="pastries.html">Pastry</a>
+                    </div>
+
+                    <div class="col-6">
+                        <a class="dropdown-item dropdown-itemform text-center" href="cupcake.html">Cup Cake</a>
+                    </div>
+
+                    <div class="col-6">
+                        <a class="dropdown-item dropdown-itemform text-center" href="tart.html">Tart</a>
+                    </div>
+
+                    <div class="col-6">
+                        <a class="dropdown-item dropdown-itemform text-center" href="tea_cake.html">Tea Cake</a>
+                    </div>
+
+                    <div class="col-6">
+                        <a class="dropdown-item dropdown-itemform text-center" href="jar_cake.html">Jar Cake</a>
+                    </div>
+                    </div>
+                </div>
+            </div>
+
+           
+            <button class="login-btn" type="button" data-bs-toggle="modal" data-bs-target="#loginModal">
+            Log In / Sign Up
+            </button>
+        </div>
+
+        <!-- Modal -->
+        <div class="modal fade" id="loginModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content login-modal">
+
+            <!-- Close button -->
+            <button
+                type="button"
+                class="btn-close custom-close"
+                data-bs-dismiss="modal"
+                aria-label="Close">
+                </button>
+
+            <div class="modal-body text-center">
+                <h4 class="mb-3 fw-bold">Login / Sign Up</h4>
+
+                <!-- Input -->
+                <input
+                type="text"
+                id="loginInput"
+                class="form-control mb-2"
+                placeholder="Enter Email ID"
+                >
+
+                <!-- Switch option -->
+                <div class="text-end mb-3">
+                <a href="#" id="switchToMobile">With Mobile</a>
+                </div>
+
+                <!-- Button -->
+                <button class="btn otp-btn w-100 mb-3">
+                Get OTP →
+                </button>
+
+                <!-- Terms -->
+                <p class="terms-text">
+                By continuing I agree to The Dessert House’s
+                <b>Terms and Conditions</b> and <b>Privacy Policy</b>.
+                </p>
+            </div>
+
+            </div>
+        </div>
+        </div>
+
+        </div>
+    </div>
+    </nav>
+
+    <!-- Carousel  -->
+    <div id="dessertCarousel" class="carousel slide carousel-fade m-3" data-bs-ride="carousel">
+
+    <!-- Slides -->
+    <div class="carousel-inner">
+
+        <div class="carousel-item active">
+        <img src="images/Property 1=Group 14.png" class="d-block w-100" alt="Slide 1">
+        </div>
+
+        <div class="carousel-item">
+        <img src="images/Property 1=Group 15.png" class="d-block w-100" alt="Slide 2">
+        </div>
+
+        <div class="carousel-item">
+        <img src="images/Property 1=Group 16.png" class="d-block w-100" alt="Slide 3">
+        </div>
+
+    </div>
+
+    <!-- Controls -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#dessertCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+    </button>
+
+    <button class="carousel-control-next" type="button" data-bs-target="#dessertCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+    </button>
+
+    </div>
+
+    <!-- Products  -->
+    <h3 class="product-header">Our Products</h3>
+
+    <div class="products-grid">
+        <div class="product-card">
+            <img src="images/18c337ac697ff4cad30974b83638fa9706e6c50a.png" alt="Product">
+            <h5>Pastries</h5>
+        </div>
+        <div class="product-card">
+            <img src="images/0a8be46e3c79cd23d2e042933f62022196a22b83.png" alt="Product">
+            <h5>Brownies</h5>
+        </div>
+        <div class="product-card">
+            <img src="images/c199e9ac46966a8421d4af3dc401aadcc4a5d481.png" alt="Product">
+            <h5>Jar Cakes</h5>
+        </div>
+
+         <div class="product-card">
+            <img src="images/8b1ffe5555ed60cbd0ed23c71ec8b8b7e5b8db08.png" alt="Product">
+            <h5>Tea Cakes</h5>
+        </div>
+        <div class="product-card">
+            <img src="images/2c556707246d8becf381ad7ff7e501b46ef09a88.png" alt="Product">
+            <h5>Tarts </h5>
+        </div>
+        <div class="product-card">
+            <img src="images/21005984f2fe7eda177be9643b4cfb29198058e9.png" alt="Product">
+            <h5>Cup Cakes</h5>
+        </div>
+    </div>
+
+
+    
+    <!-- Testimonial -->
+    <h3 class="product-header">Testimonials</h3>
+
+    <div class="testimonial-wrapper">
+        <div class="testimonial-container text-center">
+
+            <div class="testimonial fade-1">
+            <p class="quote">Always a delight coming here for pastries. 
+                This The Dessert House outlet may not be very spacious but their 
+                pastries are lip smacking good. Loved hazelnut pastry among the ones 
+                i tried. Value for money and a must visit place!
+            </p>
+            <h6 class="author">Saurabh Mehra, Madurai</h6>
+            </div>
+
+            <div class="testimonial fade-2">
+            <p class="quote"> I love all The Dessert House products but the chocolate 
+                overload brownie has been my all-time favourite and truly justifies 
+                its name with its rich chocolate gooeyness. The Dessert House is truly 
+                one of our favourite places!
+            </p>
+            <h6 class="author">Meenakshi Verma, Pudukottai </h6>
+            </div>
+
+            <div class="testimonial fade-3">
+            <p class="quote"> The Dessert House is an outlet which will always top our 
+                priority list. Scrumptious warm brownies that melt in your mouth leaving 
+                you a heavenly sensation exactly what visiting The Dessert House  
+                feels like.
+            </p>
+            <h6 class="author">Anmol Gaba, Chennai </h6>
+            </div>
+
+        </div>
+        <img src="images/Rectangle 7.png" class="image-fluid" alt="image">
+    </div>
+
+
+    <!-- Best Sellers  -->
+    <h3 class="product-header">Best Sellers Combo</h3>
+
+    <div class="products-grid">
+        <div class="product-card">
+            <img src="images/fa2ff34d6d0be74f81ab6c3a7cd21c66d9821d4b.png" alt="Product">
+            <h5>Set of Six Assorted Brownies </h5>
+        </div>
+        <div class="product-card">
+            <img src="images/0fc3c2fc6ed26c399fdd173c8b37637ae8eaaeb4.png" alt="Product">
+            <h5>Set of Six Assorted Pastries </h5>
+        </div>
+        <div class="product-card">
+            <img src="images/5127c6f0abcbf5fa7c2ea8ea906ca0b1083230ec.png" alt="Product">
+            <h5>Set of Six Assorted Pastries </h5>
+        </div>
+    </div>
+
+
+      <!-- Footer -->
+    <footer>
+        <div class="quicklink">
+            <h2>Quick Links</h2>
+        </div>
+        <div class="footer-grid">
+            
+            <a class="navbar-brand me-4 d-flex flex-column align-items-center" href="index.html">
+                <img src="images/logo.png" alt="Logo">
+            </a>
+           
+            <div class="footer-links">
+                <a href="about.html">About Us </a>
+                <a href="all_deserts.html">Desserts </a>
+                <a href="contact.html">Contact</a>
+                <a href="blog.html">Blogs</a>
+            </div>
+            <div class="footer-links no-border">
+                <a href="faq.html">FAQ</a>
+                <a href="privacy_policy.html">Privacy Policy</a>
+                <a href="terms&condition.html">Terms and Conditions</a>
+                <a href="refund.html">Refund Policy</a>
+
+            </div>
+            <div class="footer-links">
+                <a href="#"> <img src="images/Vector (1).png"> +91 987 654 3210 </a>
+                <a href="#"><img src="images/Vector (2).png"> Contact@thedesserthouse.in</a>
+                <div class="social-links">
+                    <a href="https://youtube.com/" target="_blank" ><img src="images/Group 11.png" alt="Youtube"></a>
+                    <a href="https://www.facebook.com/" target="_blank"><img src="images/Group 10.png" alt="Meta"></a>
+                    <a href="https://www.instagram.com/" target="_blank" ><img src="images/Group.png" alt="Instagram"></a>
+                </div>
+            </div>
+        </div>
+    </div>
+       
+    <div class="copyright-container">
+        <p>2024@thedesserthousein</p>
+    </div>
+    </footer>
+
+    <div class="order-now-container">
+        <a href="order-online.html" >Order Online</a>
+    </div>
+
+
+    <!-- Bootstrap Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- JS -->
+    <script src="js/script.js"></script>
+    
+</body>
+</html>
